@@ -9,6 +9,9 @@ older_blogs:
 sections:
 - title: Essays and Posts
   items:
+  - title: A new etiquette for AI use
+    href: essays/AIEtiquette.html
+    date: Dec 2026
   - title: Will AI end sloppy testing?
     href: essays/AIEndsSloppyTesting.html
     date: Nov 2026

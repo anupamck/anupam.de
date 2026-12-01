@@ -1,6 +1,6 @@
 ---
 title: "A new etiquette for AI use"
-date: "Nov 2026"
+date: "Dec 2026"
 ---
 
 I find myself in a quandary. I am excited to use AI, to bring my ideas to fruition. I am also sick of consuming other people's ideas that AI has brought to fruition. 

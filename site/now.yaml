@@ -2,6 +2,9 @@ profile_image: "images/nowPic.jpeg"
 profile_alt: "My silhouette with Berlin's Tiergarten in the backdrop"
 
 updates:
+  - href: "writing/essays/AIEtiquette.html"
+    text: "writing | A new etiquette for AI use"
+    date: "Dec 2026"
   - href: "writing/essays/AIEndsSloppyTesting.html"
     text: "writing | Will AI end sloppy testing?"
     date: "Nov 2026"
@@ -14,11 +17,8 @@ updates:
   - href: "writing/essays/fromMBAtoSoftwareDev.html"
     text: "writing | From MBA to software development"
     date: "Nov 2023"
-  - href: "writing/essays/howYouTameAnExternalAPI.html"
-    text: "writing | How do you tame an external API that constantly breaks your tests?"
-    date: "Oct 2023"
 
-updated: "13 November, 2026"
+updated: "1 December, 2026"
 
 sections:
   - title: "LLM-Judge as a calibrated instrument"
