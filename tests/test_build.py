@@ -28,3 +28,11 @@ def test_writing_index_exists(built_site):
 
 def test_projects_page_exists(built_site):
     assert (built_site / "projects" / "projects.html").exists()
+
+
+def test_essay_has_link_preview_metadata(built_site):
+    html = (built_site / "writing" / "essays" / "AIEtiquette.html").read_text()
+    assert '<meta property="og:title" content="A new etiquette for AI use" />' in html
+    assert '<meta property="og:url" content="https://anupam.de/writing/essays/AIEtiquette.html" />' in html
+    assert '<meta property="og:type" content="article" />' in html
+    assert '<meta property="og:description" content="I find myself in a quandary.' in html

@@ -2,10 +2,23 @@
 <html>
 
 <head>
-  <link type="text/css" rel="stylesheet" href="{{ base_path }}/style.css" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Anupam Krishnamurthy | {{ title }}</title>
+  <link type="text/css" rel="stylesheet" href="{{ base_path }}/style.css" />
+  {# Link-preview metadata (LinkedIn, Slack, X, etc.) #}
+  <meta property="og:site_name" content="Anupam Krishnamurthy" />
+  <meta property="og:title" content="{% if og_type == 'article' %}{{ title | e }}{% else %}Anupam Krishnamurthy | {{ title | e }}{% endif %}" />
+  <meta property="og:type" content="{{ og_type | default('website') }}" />
+  {% if page_url %}
+  <meta property="og:url" content="{{ page_url }}" />
+  <link rel="canonical" href="{{ page_url }}" />
+  {% endif %}
+  {% if description %}
+  <meta name="description" content="{{ description | e }}" />
+  <meta property="og:description" content="{{ description | e }}" />
+  {% endif %}
+  <meta name="twitter:card" content="summary" />
 </head>
 
 <body>

@@ -7,8 +7,10 @@ Preview locally: python build.py --serve
 """
 
 import argparse
+import html as html_lib
 import http.server
 import os
+import re
 import shutil
 import socketserver
 import webbrowser
@@ -23,6 +25,29 @@ CONTENT_DIR = ROOT / "site"
 TEMPLATES_DIR = ROOT / "templates"
 OUT_DIR = ROOT / "_site"
 STATIC_SOURCES = ["style.css", "images", "audio", "projects"]
+SITE_URL = "https://anupam.de"
+DESCRIPTION_MAX_LEN = 200
+
+
+def page_url(output_rel: str) -> str:
+    """Absolute public URL of a generated page, used for link previews."""
+    if output_rel == "index.html":
+        return f"{SITE_URL}/"
+    return f"{SITE_URL}/{output_rel}"
+
+
+def excerpt_from_html(content_html: str, max_len: int = DESCRIPTION_MAX_LEN) -> str:
+    """Plain-text summary from the first non-empty paragraph, for link previews."""
+    for para in re.findall(r"<p>(.*?)</p>", content_html, flags=re.DOTALL):
+        text = re.sub(r"<[^>]+>", "", para)
+        text = " ".join(html_lib.unescape(text).split())
+        if not text:
+            continue
+        if len(text) <= max_len:
+            return text
+        cut = text[:max_len].rsplit(" ", 1)[0].rstrip(",;:.-–—")
+        return cut + "…"
+    return ""
 
 
 def base_path_from_output_path(output_rel: str) -> str:
@@ -88,6 +113,7 @@ def build_now(env: Environment):
         title="Now",
         section="now",
         base_path=base_path_from_output_path(out_rel),
+        page_url=page_url(out_rel),
         profile_image=data.get("profile_image", "images/nowPic.jpeg"),
         profile_alt=data.get("profile_alt", ""),
         updates=data.get("updates", []),
@@ -112,6 +138,7 @@ def build_about(env: Environment):
         title="About",
         section="about",
         base_path=base_path_from_output_path(out_rel),
+        page_url=page_url(out_rel),
         main_html=main_html,
     )
     (OUT_DIR / out_rel).write_text(html, encoding="utf-8")
@@ -138,6 +165,7 @@ def build_projects(env: Environment):
         title="Projects",
         section="projects",
         base_path=base_path,
+        page_url=page_url(out_rel),
         projects=projects,
     )
 
@@ -170,6 +198,9 @@ def build_collection(
             section="writing",
             base_path=base_path_from_output_path(out_rel),
             content_html=content_html,
+            page_url=page_url(out_rel),
+            description=frontmatter.get("description") or excerpt_from_html(content_html),
+            og_type="article",
         )
         (OUT_DIR / out_rel).write_text(html, encoding="utf-8")
         print(f"  {out_rel}")
@@ -225,6 +256,7 @@ def build_combined_older_blogs_page(env: Environment):
         heading="Older Blogs",
         section="writing",
         base_path=base_path_from_output_path(out_rel),
+        page_url=page_url(out_rel),
         collections=collections,
     )
     (OUT_DIR / out_rel).write_text(html, encoding="utf-8")
@@ -246,6 +278,7 @@ def build_writing_index(env: Environment):
         title="Writing",
         section="writing",
         base_path=base_path_from_output_path(out_rel),
+        page_url=page_url(out_rel),
         daily_blog=data.get("daily_blog", {}),
         older_blogs=data.get("older_blogs", []),
         sections=data.get("sections", []),
