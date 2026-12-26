@@ -98,5 +98,5 @@ date: "Oct 2020"
 </p>
 <span class="separator">***</span>
 <p>
-  This post first appeared on my blog — <a href="https://anupamobserved.com">anupamobserved.com</a>.
+  This post first appeared on my blog — <a href="https://anupamobserved.wordpress.com">anupamobserved.wordpress.com</a>.
 </p>

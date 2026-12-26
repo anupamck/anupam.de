@@ -19,7 +19,7 @@ What if nobody taught us the right methods?
 
 What if, by changing one small detail about your writing, you became a more regular, eloquent and better writer?
 
-I have [blogged everyday](https://anupamobserved.com/) for most of this year, clocking more than 260 posts. But this wasn't always the case. I started blogging in 2008, but in those days, my writing was sporadic. I would write 4 posts in a single month and nothing for about four months. This went on for 9 years, until I decided to blog every day. Giving in to my nerdy side, I've plotted a graph of my blogging frequency. As you can see, the improvement has been off the charts.
+I have [blogged everyday](https://anupamobserved.wordpress.com/) for most of this year, clocking more than 260 posts. But this wasn't always the case. I started blogging in 2008, but in those days, my writing was sporadic. I would write 4 posts in a single month and nothing for about four months. This went on for 9 years, until I decided to blog every day. Giving in to my nerdy side, I've plotted a graph of my blogging frequency. As you can see, the improvement has been off the charts.
 
 ![A graph plotting number of blogposts against year. It shows a sharp increase in 2018.](../../images/blogpostFrequencyGraph.webp)
 <div class="caption">Not to be confused with the graph for Bitcoin price</div>
@@ -101,7 +101,7 @@ Editing is more effective when done in iterations rather than perfecting each pa
 
 ## The results
 
-In first 10 years since I started blogging, I had written a total of 68 posts. This year alone, I have published 260 posts as of today. The secret behind this increase has been the disciplined separation of my writing and my editing. Moreover, I have gotten 2× faster at composing my posts because of using this hack. Without a doubt, writing regularly has made me a [clearer thinker](https://anupamobserved.com/2018/06/07/how-blogging-disciplines-our-ideas/) and a [keener observer](https://anupamobserved.com/2018/03/19/why-i-write-this-blog/). Most importantly, I have enjoyed every sentence I have written.
+In first 10 years since I started blogging, I had written a total of 68 posts. This year alone, I have published 260 posts as of today. The secret behind this increase has been the disciplined separation of my writing and my editing. Moreover, I have gotten 2× faster at composing my posts because of using this hack. Without a doubt, writing regularly has made me a [clearer thinker](https://anupamobserved.wordpress.com/2018/06/07/how-blogging-disciplines-our-ideas/) and a [keener observer](https://anupamobserved.wordpress.com/2018/03/19/why-i-write-this-blog/). Most importantly, I have enjoyed every sentence I have written.
 
 Separating your writing from your editing is a long-drawn process. Even as I drafted this article, I revised a few sentences and changed a few words. But with practice, I have gotten much better at it. Considering the effort that I have invested, the results have been substantial.
 
